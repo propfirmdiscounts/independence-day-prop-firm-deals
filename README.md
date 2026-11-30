@@ -2,7 +2,7 @@
 
 Explore Independence Day prop firm deals and discount codes from 9 proprietary trading firms, with 9 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
-As of November 2026, the biggest verified Independence Day discount codes in the 2026 season are 80% OFF with code PFD at Phidias Propfirm, 70% OFF with code PFD at Funded Hero Futures, 65% OFF with code PFD at Funded Hero, and 50% OFF with code CSV at Goat Funded Trader.
+As of November 2026, the biggest verified Independence Day discount codes in the 2026 season are 80% OFF with code PFD at Phidias Propfirm, 70% OFF with code PFD at Funded Hero Futures, 65% OFF with code PFD at Funded Hero, 50% OFF with code CSV at Goat Funded Trader, and 20% OFF with code PFD at ThinkCapital.
 
 ## Prop Firms with the Highest Independence Day Discounts 2026
 
@@ -13,10 +13,10 @@ As of November 2026, the biggest verified Independence Day discount codes in the
 | 3 | Funded Hero | PFD | 65% | 65% Off All Challenge Accounts Overview (code PFD) | [View Deal](https://propfirmdiscount.com/deals/funded-hero/funded-hero-65-off-independence-day/) | Ended | [Funded Hero Page](https://propfirmdiscount.com/prop-firm/funded-hero/) |
 | 4 | Goat Funded Trader | CSV | 50% | 50% Off All Challenge Pricing (code CSV) | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-50-off-independence-day/) | Ended | [Goat Funded Trader Page](https://propfirmdiscount.com/prop-firm/goat-funded-trader/) |
 | 5 | TX3 Funding | PFD1 | 50% | 30% Off All Evaluation Accounts ($5K to $300K) | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-30-off-independence-day-promotion/) | Ended | [TX3 Funding Page](https://propfirmdiscount.com/prop-firm/tx3-funding/) |
-| 6 | Finotive Funding | PFDC | 25% | 30% Discount on Challenge Pricing with Additional Account Entitlement | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-independence-day-promo-30-off-bogo/) | Ended | [Finotive Funding Page](https://propfirmdiscount.com/prop-firm/finotive-funding/) |
-| 7 | For Traders | VGYCKXLTY9 | 15% | 30% Off All Accounts and Conditional Second Evaluation | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-independence-day/) | Ended | [For Traders Page](https://propfirmdiscount.com/prop-firm/fortraders/) |
-| 8 | FXIFY | FXIFY2WRIVW | 10% | 30% Off Eligible Evaluation Accounts and 90% Performance Split Add-On | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-30-off-independence-day-promotion/) | Ended | [FXIFY Page](https://propfirmdiscount.com/prop-firm/fxify/) |
-| 9 | ThinkCapital | PFD | 10% | 20% Off $2,500 to $50,000 Accounts | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-20-off-independence-day/) | Ended | [ThinkCapital Page](https://propfirmdiscount.com/prop-firm/thinkcapital/) |
+| 6 | ThinkCapital | PFD | 20% | 20% Off $2,500 to $50,000 Accounts (code PFD) | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-20-off-independence-day/) | Ended | [ThinkCapital Page](https://propfirmdiscount.com/prop-firm/thinkcapital/) |
+| 7 | Finotive Funding | PFDC | 25% | 30% Discount on Challenge Pricing with Additional Account Entitlement | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-independence-day-promo-30-off-bogo/) | Ended | [Finotive Funding Page](https://propfirmdiscount.com/prop-firm/finotive-funding/) |
+| 8 | For Traders | VGYCKXLTY9 | 15% | 30% Off All Accounts and Conditional Second Evaluation | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-30-off-independence-day/) | Ended | [For Traders Page](https://propfirmdiscount.com/prop-firm/fortraders/) |
+| 9 | FXIFY | FXIFY2WRIVW | 10% | 30% Off Eligible Evaluation Accounts and 90% Performance Split Add-On | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-30-off-independence-day-promotion/) | Ended | [FXIFY Page](https://propfirmdiscount.com/prop-firm/fxify/) |
 
 The latest recorded Independence Day-tagged promotion is Funded Hero offering 65% Off All Challenge Accounts Overview (code PFD), published on July 3, 2026. The offer has since ended.
 
@@ -60,7 +60,7 @@ Total deals tracked: **9**
 |---|---|---|---|---|---|---|
 | 2026-07-03 | Funded Hero | Funded Hero: 65% Off All Challenge Accounts Overview (code PFD) | 65% off | Ended | Independence Day | [View Deal](https://propfirmdiscount.com/deals/funded-hero/funded-hero-65-off-independence-day/) |
 | 2026-07-03 | Funded Hero Futures | Funded Hero Futures: Save 70% on Upfront Entry Cost Across All Trading Challenges (code PFD) | 70% off | Ended | Independence Day | [View Deal](https://propfirmdiscount.com/deals/funded-hero-futures/funded-hero-futures-70-off-independence-day/) |
-| 2026-07-03 | ThinkCapital | ThinkCapital: 20% Off $2,500 to $50,000 Accounts | 20% off | Ended | Independence Day | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-20-off-independence-day/) |
+| 2026-07-03 | ThinkCapital | ThinkCapital: 20% Off $2,500 to $50,000 Accounts (code PFD) | 20% off | Ended | Independence Day | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-20-off-independence-day/) |
 | 2026-07-03 | Finotive Funding | Finotive Funding: 30% Discount on Challenge Pricing with Additional Account Entitlement | 30% off | Ended | Independence Day | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-independence-day-promo-30-off-bogo/) |
 | 2026-07-03 | Phidias Propfirm | Phidias Propfirm: 50K Fundamental for $95 and Up to 80% Off Challenge Pricing (code PFD) | 80% off | Ended | Independence Day | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-independence-day-95-fundamental-account/) |
 | 2026-07-03 | TX3 Funding | TX3 Funding: 30% Off All Evaluation Accounts ($5K to $300K) | 30% off | Ended | Independence Day | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-30-off-independence-day-promotion/) |

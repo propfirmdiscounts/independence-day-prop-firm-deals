@@ -43,7 +43,7 @@
     "deal_id": 12280,
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
-    "title": "20% Off $2,500 to $50,000 Accounts",
+    "title": "20% Off $2,500 to $50,000 Accounts (code PFD)",
     "event": "Independence Day",
     "offer_type": "coupon",
     "scope": [
@@ -51,7 +51,7 @@
     ],
     "discount_value": "20%",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "date_published": "2026-07-03",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-20-off-independence-day/",
