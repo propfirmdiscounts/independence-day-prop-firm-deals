@@ -1,8 +1,10 @@
-# Independence Day Prop Firm Deals & Discount Codes (2026)
+# Independence Day Prop Firm Deals & Discount Codes (2027)
 
 Explore Independence Day prop firm deals and discount codes from 9 proprietary trading firms, with 9 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
-As of December 2026, the biggest verified Independence Day discount codes in the 2026 season are 80% OFF with code PFD at Phidias Propfirm, 70% OFF with code PFD at Funded Hero Futures, 65% OFF with code PFD at Funded Hero, 50% OFF with code CSV at Goat Funded Trader, and 20% OFF with code PFD at ThinkCapital.
+As of January 2027, the biggest verified Independence Day discount codes in the 2026 season are 80% OFF with code PFD at Phidias Propfirm, 70% OFF with code PFD at Funded Hero Futures, 65% OFF with code PFD at Funded Hero, 50% OFF with code CSV at Goat Funded Trader, and 20% OFF with code PFD at ThinkCapital.
+
+**The Independence Day 2027 season is coming soon.** The last season that ran was 2026: 9 deals from 9 firms, published 2026-07-01 to 2026-07-03. Discount codes are not seasonal — every one below works today — and new 2027 Independence Day deals appear here as they are published, so check back for the lineup.
 
 ## Prop Firms with the Highest Independence Day Discounts 2026
 
